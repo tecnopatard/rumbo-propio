@@ -1,0 +1,17 @@
+{
+  "name": "Rumbo Propio",
+  "short_name": "Rumbo Propio",
+  "description": "Un juego de tablero para aprender a manejar el dinero.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d3b46",
+  "theme_color": "#0d3b46",
+  "icons": [
+    { "src": "icono/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono/app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono/android-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
